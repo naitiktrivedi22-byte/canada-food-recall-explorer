@@ -1,0 +1,143 @@
+{
+ "food_rows": 5380,
+ "published_labels": 4513,
+ "model_tags": 867,
+ "totals": {
+  "Allergen": 2321,
+  "Microbial": 1798,
+  "Foreign matter": 643,
+  "Other": 422,
+  "Chemical": 196
+ },
+ "class1_share": {
+  "Allergen": 0.407,
+  "Chemical": 0.179,
+  "Foreign matter": 0.031,
+  "Microbial": 0.532,
+  "Other": 0.036
+ },
+ "by_year": {
+  "2011": {
+   "Allergen": 214,
+   "Chemical": 38,
+   "Foreign matter": 48,
+   "Microbial": 114,
+   "Other": 30
+  },
+  "2012": {
+   "Allergen": 165,
+   "Chemical": 26,
+   "Foreign matter": 55,
+   "Microbial": 227,
+   "Other": 12
+  },
+  "2013": {
+   "Allergen": 233,
+   "Chemical": 19,
+   "Foreign matter": 33,
+   "Microbial": 122,
+   "Other": 33
+  },
+  "2014": {
+   "Allergen": 410,
+   "Chemical": 15,
+   "Foreign matter": 36,
+   "Microbial": 113,
+   "Other": 37
+  },
+  "2015": {
+   "Allergen": 181,
+   "Chemical": 15,
+   "Foreign matter": 44,
+   "Microbial": 94,
+   "Other": 47
+  },
+  "2016": {
+   "Allergen": 196,
+   "Chemical": 5,
+   "Foreign matter": 61,
+   "Microbial": 115,
+   "Other": 31
+  },
+  "2017": {
+   "Allergen": 131,
+   "Chemical": 10,
+   "Foreign matter": 57,
+   "Microbial": 123,
+   "Other": 26
+  },
+  "2018": {
+   "Allergen": 104,
+   "Chemical": 8,
+   "Foreign matter": 37,
+   "Microbial": 130,
+   "Other": 24
+  },
+  "2019": {
+   "Allergen": 127,
+   "Chemical": 5,
+   "Foreign matter": 43,
+   "Microbial": 157,
+   "Other": 23
+  },
+  "2020": {
+   "Allergen": 86,
+   "Chemical": 17,
+   "Foreign matter": 31,
+   "Microbial": 81,
+   "Other": 10
+  },
+  "2021": {
+   "Allergen": 92,
+   "Chemical": 12,
+   "Foreign matter": 28,
+   "Microbial": 102,
+   "Other": 17
+  },
+  "2022": {
+   "Allergen": 82,
+   "Chemical": 5,
+   "Foreign matter": 30,
+   "Microbial": 90,
+   "Other": 18
+  },
+  "2023": {
+   "Allergen": 69,
+   "Chemical": 7,
+   "Foreign matter": 20,
+   "Microbial": 67,
+   "Other": 34
+  },
+  "2024": {
+   "Allergen": 53,
+   "Chemical": 5,
+   "Foreign matter": 50,
+   "Microbial": 60,
+   "Other": 26
+  },
+  "2025": {
+   "Allergen": 79,
+   "Chemical": 7,
+   "Foreign matter": 33,
+   "Microbial": 135,
+   "Other": 16
+  },
+  "2026": {
+   "Allergen": 99,
+   "Chemical": 2,
+   "Foreign matter": 37,
+   "Microbial": 68,
+   "Other": 38
+  }
+ },
+ "top_published_allergens": {
+  "milk": 752,
+  "egg": 358,
+  "sulphites": 210,
+  "mustard": 183,
+  "soy": 178,
+  "wheat": 176,
+  "peanut": 171,
+  "gluten": 132
+ }
+}
